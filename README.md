@@ -140,7 +140,7 @@ Configure API credentials securely through deployment environment variables.
 
 ## 10. Author
 
-**Arnab Mondal**
+"Piyush Kumar"
 
 B.Tech – Computer Science and Engineering (AIML)  
 Brainware University
